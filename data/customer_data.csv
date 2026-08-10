@@ -1,0 +1,19 @@
+Customer_ID,Name,Age,Gender,City,Purchase_Amount,Purchase_Date
+C001,Arun,25,Male,Chennai,2500,2026-01-10
+C002,Priya,28,Female,Chennai,3200,2026-01-12
+C003,Rahul,32,male,Bangalore,1800,2026-01-15
+C004,Divya,,Female,Chennai,4500,2026-01-18
+C005,Karthik,24,Male,bangalore,2200,2026-01-20
+C006,Meena,29,Female,Coimbatore,,2026-01-22
+C007,Suresh,35,Male,Chennai,5000,2026-01-25
+C008,Anitha,27,Female,Chennai,2800,2026-01-27
+C009,Ravi,31,Male,Bangalore,3500,2026-01-30
+C010,Latha,26,Female,coimbatore,1900,2026-02-02
+C011,Arun,25,Male,Chennai,2500,2026-01-10
+C012,Priya,28,female,Chennai,3200,2026-02-05
+C013,Vijay,not available,Male,Bangalore,2700,2026-02-07
+C014,Saranya,30,Female,Chennai,4100,2026-02-10
+C015,Manoj,33,Male,Chennai,invalid,2026-02-12
+C016,Keerthi,27,Female,Coimbatore,3000,2026-02-15
+C017,Ajay,29,M,Bangalore,2400,2026-02-18
+C018,Swetha,26,Female,Chennai,2800,

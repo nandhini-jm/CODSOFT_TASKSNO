@@ -1,0 +1,62 @@
+pandas
+# Data Cleaning and Preprocessing
+
+## Internship Task 1
+
+This project demonstrates data cleaning and preprocessing using Python and Pandas.
+
+## Objective
+
+- Import and inspect a dataset using Python
+- Identify missing values
+- Identify duplicate records
+- Handle missing values
+- Remove duplicate records
+- Correct inconsistent data entries
+- Correct data types
+- Save the cleaned dataset as a new CSV file
+
+## Technologies Used
+
+- Python
+- Pandas
+- CSV
+
+## Dataset
+
+The dataset contains customer information such as:
+
+- Customer ID
+- Name
+- Age
+- Gender
+- City
+- Purchase Amount
+- Purchase Date
+
+## Data Cleaning Steps
+
+1. Loaded the customer dataset using Pandas.
+2. Inspected the dataset structure and data types.
+3. Identified missing values.
+4. Converted invalid numerical values to missing values.
+5. Filled missing Age values using the median.
+6. Filled missing Purchase Amount values using the median.
+7. Handled missing Purchase Date values.
+8. Removed duplicate records.
+9. Standardized Gender values.
+10. Standardized City names.
+11. Saved the cleaned dataset as a new CSV file.
+
+## Project Structure
+
+```text
+data-cleaning-preprocessing/
+│
+├── data/
+│   ├── customer_data.csv
+│   └── cleaned_customer_data.csv
+│
+├── data_cleaning.py
+├── README.md
+└── requirements.txt
